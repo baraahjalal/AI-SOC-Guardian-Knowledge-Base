@@ -28,6 +28,7 @@ updated: 2026-12-24
 
 ## قرار الفريق
 
+- [ ] الموافقة على الأدوات المقترحة: Zotero، أربع مهارات، وOpenAlex ([[Tools and Skills]])
 - [ ] الموافقة على نقاط الفصل 1 وأسلوب القسم 1.1 ([[Chapter 1 - Introduction]])
 - [ ] معادلة سياسة C وطريقة تحديد الـ criticality (Q2 وQ3)
 - [ ] نوع الـ boosting (Q5). الاقتراح: HistGradientBoosting، لأنه أسرع على الداتا الكبيرة وموجود في scikit-learn
@@ -37,6 +38,7 @@ updated: 2026-12-24
 ## شغل الفريق
 
 - [ ] قراءة الأبحاث الستة الأولى ([[Literature Matrix]])
+- [ ] تحديد جهاز Windows أو Linux لأداة CICFlowMeter المصلحة (Q8)
 - [ ] خطة تجارب أجهزة الفريق: الاستخدام العادي، الهجمات البسيطة، وسجل بالوقت والنوع (P4 وQ8)
 - [ ] نقل كلام المشروع من ChatGPT ([[Extract from ChatGPT]])
 

@@ -21,7 +21,7 @@ tags: [index]
 | التصميم | [[System Architecture]] |
 | الداتا والموديلات | [[Dataset and Cleaning]] · [[Corrected Dataset]] · [[Models and Evaluation]] · [[Kaggle]] |
 | القرارات | [[Decision Log]] · [[Open Questions]] · [[Project Review]] · [[Known Source Errors]] |
-| التقدم | [[Pending]] · [[Current Status]] · [[Timeline]] |
+| التقدم | [[Pending]] · [[Current Status]] · [[Timeline]] · [[Tools and Skills]] |
 | التوثيق | [[Thesis Plan]] · [[Chapter 1 - Introduction]] · [[Thesis Examples]] |
 | المراجع | [[References]] · [[Literature Matrix]] |
 | الملفات الأصلية | [[Sources Index]] |

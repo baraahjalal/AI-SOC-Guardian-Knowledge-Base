@@ -111,6 +111,7 @@ Each attack type occurs in only one session. PortScan, for example, is only in F
 | Decisions and reasons | `04 Decisions/Decision Log.md` |
 | Undecided points | `04 Decisions/Open Questions.md` |
 | Errors in source files | `04 Decisions/Known Source Errors.md` |
+| Tools and skills: installed, proposed, rejected | `05 Progress/Tools and Skills.md` |
 | Everything pending, in one list | `05 Progress/Pending.md` |
 | Critical review: strengths, weaknesses, proposed fixes | `04 Decisions/Project Review.md` |
 | Status | `05 Progress/Current Status.md` |
