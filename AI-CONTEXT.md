@@ -120,3 +120,5 @@ Each attack type occurs in only one session. PortScan, for example, is only in F
 ## Keeping this up to date
 
 If you can edit files, update this vault after every piece of work, without being asked: when a decision changes, update `Decision Log.md`; when work is finished, update `Current Status.md`; when anything is opened, answered, or finished, update `05 Progress/Pending.md`, which is the only list of pending items; then update this file if the fact appears here. Do not edit files in `07 Sources/`.
+
+The vault is its own git repository, backed up to the **private** GitHub repo `baraahjalal/AI-SOC-Guardian-Knowledge-Base`. The backup does not update by itself. Ask the student before pushing, unless this file says automatic pushing was approved. Never make that repo public: it holds team names and another team's thesis. Project code goes in the separate public repo `baraahjalal/AI_SOC_Guardian`.
