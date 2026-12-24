@@ -1,0 +1,208 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1798109715017,
+      "path": "Home.md",
+      "title": "Home"
+    },
+    {
+      "type": "file",
+      "ctime": 1798109715018,
+      "path": "AI-CONTEXT.md",
+      "title": "AI-CONTEXT"
+    },
+    {
+      "type": "file",
+      "ctime": 1798109715019,
+      "path": "05 Progress/Current Status.md",
+      "title": "Current Status"
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715024,
+      "title": "Project",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715025,
+          "path": "05 Progress/Pending.md",
+          "title": "Pending"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715020,
+          "path": "01 Project/Project Overview.md",
+          "title": "Project Overview"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715020,
+          "path": "01 Project/Supervisor Notes.md",
+          "title": "Supervisor Notes"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715021,
+          "path": "01 Project/Chapter 4 Requirements.md",
+          "title": "Chapter 4 Requirements"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715022,
+          "path": "02 Design/System Architecture.md",
+          "title": "System Architecture"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715023,
+          "path": "05 Progress/Timeline.md",
+          "title": "Timeline"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715024,
+          "path": "01 Project/Message to Supervisor.md",
+          "title": "Message to Supervisor"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715027,
+      "title": "Data & ML",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715025,
+          "path": "03 Data & ML/Dataset and Cleaning.md",
+          "title": "Dataset and Cleaning"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715026,
+          "path": "03 Data & ML/Models and Evaluation.md",
+          "title": "Models and Evaluation"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715127,
+          "path": "03 Data & ML/Kaggle.md",
+          "title": "Kaggle"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715128,
+          "path": "03 Data & ML/Corrected Dataset.md",
+          "title": "Corrected Dataset"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715031,
+      "title": "Decisions",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715028,
+          "path": "04 Decisions/Decision Log.md",
+          "title": "Decision Log"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715029,
+          "path": "04 Decisions/Open Questions.md",
+          "title": "Open Questions"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715030,
+          "path": "04 Decisions/Known Source Errors.md",
+          "title": "Known Source Errors"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715031,
+          "path": "04 Decisions/Project Review.md",
+          "title": "Project Review"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715036,
+      "title": "Sources",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715032,
+          "path": "06 References/References.md",
+          "title": "References"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715033,
+          "path": "07 Sources/Sources Index.md",
+          "title": "Sources Index"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715034,
+          "path": "07 Sources/Proposal (readable).md",
+          "title": "Proposal (readable)"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715035,
+          "path": "07 Sources/Cleaning Notebook (readable).md",
+          "title": "Cleaning Notebook (readable)"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715039,
+      "title": "Import",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715037,
+          "path": "00 Inbox/Extract from ChatGPT.md",
+          "title": "Extract from ChatGPT"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1798109715139,
+      "title": "Documentation",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1798109715140,
+          "path": "08 Documentation/Thesis Plan.md",
+          "title": "Thesis Plan"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715141,
+          "path": "08 Documentation/Thesis Examples.md",
+          "title": "Thesis Examples"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715142,
+          "path": "08 Documentation/Chapter 1 - Introduction.md",
+          "title": "Chapter 1"
+        },
+        {
+          "type": "file",
+          "ctime": 1798109715143,
+          "path": "06 References/Literature Matrix.md",
+          "title": "Literature Matrix"
+        }
+      ]
+    }
+  ]
+}

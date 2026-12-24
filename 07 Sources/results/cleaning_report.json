@@ -1,0 +1,52 @@
+{
+  "project": "AI-SOC Guardian",
+  "dataset": "CIC-IDS2017 (8 CSV files)",
+  "started_utc": "2026-12-20T18:11:20+00:00",
+  "finished_utc": "2026-12-20T18:13:50+00:00",
+  "versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.0",
+    "pyarrow": "23.0.1"
+  },
+  "config": {
+    "random_seed": 42,
+    "metadata_separated": [
+      "Destination Port"
+    ],
+    "nan_inf_strategy": "drop rows",
+    "duplicate_definition": "all features + Label, keep first (chronological)",
+    "conflict_strategy": "drop all rows of conflicting groups",
+    "float_downcast": false
+  },
+  "counts": {
+    "raw_rows": 2830743,
+    "clean_rows": 2232624,
+    "n_features": 76,
+    "benign": 1896402,
+    "malicious": 336222,
+    "duplicates_removed": 594712,
+    "duplicates_cross_session": 155617,
+    "duplicates_cross_day": 151483,
+    "nan_inf_rows_removed": 2867,
+    "conflicting_rows_removed": 540
+  },
+  "constant_features": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "clean_file": {
+    "name": "cicids2017_clean.parquet",
+    "sha256": "587a1ce03976a1bf3b0607f2d7bcfa51a7728287af6b82f1fb1bc906df714fed",
+    "size_MB": 296.52
+  },
+  "validation_checks_all_passed": true
+}

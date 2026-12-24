@@ -1,0 +1,9 @@
+session,Benign,Bot,DDoS,DoS GoldenEye,DoS Hulk,DoS Slowhttptest,DoS slowloris,FTP-Patator,Heartbleed,Infiltration,PortScan,SSH-Patator,Web Attack - Brute Force,Web Attack - Sql Injection,Web Attack - XSS
+MON,458826,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TUE,380113,0,0,0,0,0,0,5931,0,0,0,3219,0,0,0
+WED,379456,0,0,10286,172712,5228,5383,0,11,0,0,0,0,0,0
+THU_AM,140876,0,0,0,0,0,0,0,0,0,0,0,1470,21,652
+THU_PM,190770,0,0,0,0,0,0,0,0,36,0,0,0,0,0
+FRI_AM,157385,1412,0,0,0,0,0,0,0,0,0,0,0,0,0
+FRI_PS,103854,0,0,0,0,0,0,0,0,0,1850,0,0,0,0
+FRI_DD,85122,0,128011,0,0,0,0,0,0,0,0,0,0,0,0

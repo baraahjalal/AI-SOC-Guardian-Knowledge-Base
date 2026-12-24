@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Architecture" id="0">
+    <mxGraphModel dx="827" dy="779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n3" parent="1" style="rounded=1;dashed=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=10;fontSize=12;strokeColor=#888888;strokeWidth=2;" value="Part 1: Training (run once)" vertex="1">
+          <mxGeometry height="120" width="780" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=1;dashed=1;fillColor=none;verticalAlign=top;align=left;spacingLeft=10;fontSize=12;strokeColor=#888888;strokeWidth=2;" value="Part 2: Replay (every run)" vertex="1">
+          <mxGeometry height="330" width="780" x="30" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontSize=12;strokeWidth=2;" value="&lt;b&gt;data/raw&lt;/b&gt;&lt;br&gt;CIC-IDS2017 CSVs" vertex="1">
+          <mxGeometry height="70" width="140" x="40" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontSize=12;strokeWidth=2;" value="&lt;b&gt;preprocess.py&lt;/b&gt;&lt;br&gt;Clean, split, fit on train only" vertex="1">
+          <mxGeometry height="70" width="150" x="220" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontSize=12;strokeWidth=2;" value="&lt;b&gt;train.py&lt;/b&gt;&lt;br&gt;3 models + calibration" vertex="1">
+          <mxGeometry height="70" width="150" x="410" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEEDFE;strokeColor=#534AB7;fontSize=12;strokeWidth=2;" value="&lt;b&gt;models/&lt;/b&gt;&lt;br&gt;Model, pipeline, calibration, alert threshold" vertex="1">
+          <mxGeometry height="70" width="180" x="600" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" edge="1" parent="1" source="n5" style="endArrow=classic;html=1;strokeWidth=2;" target="n6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" edge="1" parent="1" source="n6" style="endArrow=classic;html=1;strokeWidth=2;" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" edge="1" parent="1" source="n7" style="endArrow=classic;html=1;strokeWidth=2;" target="n8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;replay.py&lt;/b&gt;&lt;br&gt;Read CSV rows" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;predict.py&lt;/b&gt;&lt;br&gt;Calibrated score" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;alerts.py&lt;/b&gt;&lt;br&gt;Score &gt;= threshold" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;explain.py&lt;/b&gt;&lt;br&gt;SHAP" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;rank.py&lt;/b&gt;&lt;br&gt;FIFO / score / score+context" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" edge="1" parent="1" source="n12" style="endArrow=classic;html=1;strokeWidth=2;" target="n13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" edge="1" parent="1" source="n13" style="endArrow=classic;html=1;strokeWidth=2;" target="n14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" edge="1" parent="1" source="n14" style="endArrow=classic;html=1;strokeWidth=2;" target="n15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" edge="1" parent="1" source="n15" style="endArrow=classic;html=1;strokeWidth=2;" target="n16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" edge="1" parent="1" source="n8" style="endArrow=classic;html=1;dashed=1;strokeWidth=2;" target="n13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1EFE8;strokeColor=#5F5E5A;fontSize=12;strokeWidth=2;" value="&lt;b&gt;storage.py&lt;/b&gt;&lt;br&gt;SQLite or CSV: predictions, alerts, SHAP, ranks" vertex="1">
+          <mxGeometry height="50" width="760" x="40" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" edge="1" parent="1" source="n13" style="endArrow=classic;html=1;strokeWidth=2;" target="n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" edge="1" parent="1" source="n14" style="endArrow=classic;html=1;strokeWidth=2;" target="n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" edge="1" parent="1" source="n15" style="endArrow=classic;html=1;strokeWidth=2;" target="n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" edge="1" parent="1" source="n16" style="endArrow=classic;html=1;strokeWidth=2;" target="n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5EE;strokeColor=#0F6E56;fontSize=12;strokeWidth=2;" value="&lt;b&gt;app.py&lt;/b&gt;&lt;br&gt;Streamlit: ranked queue + alert detail" vertex="1">
+          <mxGeometry height="60" width="360" x="40" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1EFE8;strokeColor=#5F5E5A;fontSize=12;strokeWidth=2;" value="&lt;b&gt;evaluation.py&lt;/b&gt;&lt;br&gt;Metrics, precision@k, prediction and SHAP timing" vertex="1">
+          <mxGeometry height="60" width="360" x="440" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" edge="1" parent="1" source="n22" style="endArrow=classic;html=1;strokeWidth=2;" target="n27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" edge="1" parent="1" source="n22" style="endArrow=classic;html=1;strokeWidth=2;" target="n28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
