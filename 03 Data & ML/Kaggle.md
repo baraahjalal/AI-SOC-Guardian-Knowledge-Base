@@ -28,7 +28,7 @@ updated: 2026-12-27
 
 ## مجلد المشروع في Kaggle
 
-الـ Collection: [AI-SOC Guardian](https://www.kaggle.com/work/collections/19925426)، وانعمل يوم 2026-12-24. الرابط يفتح من حساب `baraaharebi` بس، لأن صفحة Your Work خاصة.
+الـ Collection: [AI-SOC Guardian](https://www.kaggle.com/work/collections/19925426)، وانعمل يوم 2026-12-24. الرابط يفتح من حساب `baraaharebi` بس، لأن صفحة Your Work خاصة. فيه الاثنين: المعتمد والسابق (2026-12-27).
 
 كل notebook جديد لازم ينضاف ليه: من **Your Work** يتحدد الـ notebook، وبعدها أيقونة المجلد، وبعدها `AI-SOC Guardian`. الإضافة من الموقع بس، أداة Kaggle ما تدعمهاش.
 

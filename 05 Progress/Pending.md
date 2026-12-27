@@ -29,7 +29,6 @@ updated: 2026-12-27
 ## قرار الفريق
 
 - [ ] الموافقة على الأدوات المقترحة: Zotero، أربع مهارات، وOpenAlex ([[Tools and Skills]])
-- [ ] إضافة الـ notebook الجديدة للـ Collection في Kaggle (تحتاج تسجيل دخول في الموقع، [[Kaggle]])
 - [ ] عمل Kaggle Group للزميلات ومشاركة الـ notebooks معاها، بدل مشاركة الـ Collection ([[Kaggle]])
 - [ ] مراجعة نص الداتا للفصل 3 ([[Chapter 3 - Dataset Section]])
 - [ ] الموافقة على نقاط الفصل 1 وأسلوب القسم 1.1 ([[Chapter 1 - Introduction]])
@@ -65,5 +64,5 @@ updated: 2026-12-27
 
 ## خلص
 
-- [x] تنظيف النسخة المصححة، 2026-12-27 ([[Dataset and Cleaning]])
+- [x] تنظيف النسخة المصححة وإضافتها للـ Collection، 2026-12-27 ([[Dataset and Cleaning]])
 - [x] نسخة احتياطية خاصة للقاعدة (R10)، 2026-12-24
