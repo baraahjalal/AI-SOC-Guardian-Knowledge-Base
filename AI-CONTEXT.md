@@ -61,6 +61,7 @@ In normal operation, new flows arrive without a label ("dark area"). The system 
 - Rows are ordered by `flow_end` (`Timestamp` + `Flow Duration`), which is the arrival order for replay and FIFO.
 - Train only on `use_for_training = True` and only on the columns listed in `feature_columns.json`. Never let one `pattern_id` appear in both train and test.
 - `Protocol`, `ICMP Code` and `ICMP Type` are nominal codes, not quantities.
+- Known shortcut: packets above 1,514 bytes appear in almost all DoS Hulk, GoldenEye and DDoS rows and in about 1 of 7 benign rows, because of how the traffic was captured. Always report results with and without the packet-length features.
 - IP addresses and ports are in a separate metadata file that contains no labels.
 - Raw dataset on Kaggle: `ernie55ernie/improved-cicids2017-and-csecicids2018`, folder `CICIDS2017_improved` only. Its files match the official archive by CRC32.
 - **Previous dataset (replaced):** original CIC-IDS2017, `chethuhn/network-intrusion-dataset`, 2,830,743 raw and 2,232,624 clean rows, 76 features. Use its numbers only for comparison: `03 Data & ML/Original Dataset.md`. `07 Sources/results/` belongs to it.
@@ -107,6 +108,7 @@ Each attack type occurs on only one day, except port scanning, which has two nam
 | Kaggle notebooks and which one is current | `03 Data & ML/Kaggle.md` |
 | Models, ranking, metrics | `03 Data & ML/Models and Evaluation.md` |
 | Verified references and how much of each was read | `06 References/References.md` |
+| Dataset alternatives compared (proposal) | `03 Data & ML/Dataset Options.md` |
 | Why the dataset changed, and what is different | `03 Data & ML/Corrected Dataset.md` |
 | Original dataset results (replaced) | `03 Data & ML/Original Dataset.md` |
 | Draft thesis text about the dataset change | `08 Documentation/Chapter 3 - Dataset Section.md` |

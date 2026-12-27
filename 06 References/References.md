@@ -1,12 +1,12 @@
 ---
 tags: [references]
 source: "Crossref, USENIX, NeurIPS, JMLR, NIST"
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # References
 
-38 مرجع. البيانات مأخوذة من الناشر أو من Crossref يوم 2026-12-24، ومش مكتوبة من الذاكرة. ما ظهرش سحب (retraction) في الأبحاث اللي تفحصت في OpenAlex.
+43 مرجع. البيانات مأخوذة من الناشر أو من Crossref يوم 2026-12-24 (وخمسة يوم 2026-12-27)، ومش مكتوبة من الذاكرة. ما ظهرش سحب (retraction) في الأبحاث اللي تفحصت في OpenAlex.
 
 > [!warning] قبل الاستشهاد
 > عمود "القراءة" يوري قداش انقرا من البحث لحد توّا. لازم الفريق يقرا الجزء المستشهد بيه قبل التسليم.
@@ -52,6 +52,11 @@ updated: 2026-12-24
 | Liu2022 | L. Liu, G. Engelen, T. Lynar, D. Essam, and W. Joosen, "Error Prevalence in NIDS datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018," in *Proc. IEEE Conf. Commun. Netw. Secur. (CNS)*, 2022, pp. 254–262, doi: [10.1109/CNS56114.2022.9947235](https://doi.org/10.1109/CNS56114.2022.9947235) | ملخص وصفحة المشروع | 3, 6 |
 | Lanvin2023 | M. Lanvin, P.-F. Gimenez, Y. Han, F. Majorczyk, L. Mé, and É. Totel, "Errors in the CICIDS2017 Dataset and the Significant Differences in Detection Performances It Makes," in *Risks and Security of Internet and Systems (CRiSIS 2022)*, LNCS, Springer, 2023, pp. 18–33, doi: [10.1007/978-3-031-31108-6_2](https://doi.org/10.1007/978-3-031-31108-6_2) | ملخص | 3, 6 |
 | Rosay2022 | A. Rosay, E. Cheval, F. Carlier, and P. Leroux, "Network Intrusion Detection: A Comprehensive Analysis of CIC-IDS2017," in *Proc. 8th Int. Conf. Inf. Syst. Secur. Privacy (ICISSP)*, 2022, pp. 25–36, doi: [10.5220/0010774000003120](https://doi.org/10.5220/0010774000003120) | ملخص | 3 |
+| Goldschmidt2025 | P. Goldschmidt and D. Chudá, "Network intrusion datasets: A survey, limitations, and recommendations," *Comput. Secur.*, vol. 156, Art. no. 104510, 2025, doi: [10.1016/j.cose.2025.104510](https://doi.org/10.1016/j.cose.2025.104510) | نص (نسخة arXiv) | 2, 3, 6 |
+| Flood2024 | R. Flood, G. Engelen, D. Aspinall, and L. Desmet, "Bad Design Smells in Benchmark NIDS Datasets," in *Proc. IEEE 9th Eur. Symp. Secur. Privacy (EuroS&P)*, 2024, pp. 658–675, doi: [10.1109/EuroSP60621.2024.00042](https://doi.org/10.1109/EuroSP60621.2024.00042) | نص | 2, 3, 6 |
+| Silva2025 | M. Silva et al., "GeNIS: A modular dataset for network intrusion detection and classification," *Data Brief*, vol. 60, Art. no. 111487, 2025, doi: [10.1016/j.dib.2025.111487](https://doi.org/10.1016/j.dib.2025.111487) | نص | 3 |
+| Dijk2024 | A. Dijk, E. Halisdemir, C. Melella, A. Schu, M. Pihelgas, and R. Meier, "LSPR23: A novel IDS dataset from the largest live-fire cybersecurity exercise," *J. Inf. Secur. Appl.*, vol. 85, Art. no. 103847, 2024, doi: [10.1016/j.jisa.2024.103847](https://doi.org/10.1016/j.jisa.2024.103847) | ملخص | 3 |
+| Luay2026 | M. Luay et al., "Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection," *IEEE Access*, vol. 14, pp. 66899–66913, 2026, doi: [10.1109/ACCESS.2026.3688204](https://doi.org/10.1109/ACCESS.2026.3688204) | نص (نسخة arXiv) | 3 |
 | DraperGil2016 | G. Draper-Gil, A. H. Lashkari, M. S. I. Mamun, and A. A. Ghorbani, "Characterization of Encrypted and VPN Traffic using Time-related Features," in *Proc. 2nd Int. Conf. Inf. Syst. Secur. Privacy (ICISSP)*, 2016, pp. 407–414, doi: [10.5220/0005740704070414](https://doi.org/10.5220/0005740704070414) | بيانات | 3 |
 | Moustafa2015 | N. Moustafa and J. Slay, "UNSW-NB15: a comprehensive data set for network intrusion detection systems," in *Proc. Mil. Commun. Inf. Syst. Conf. (MilCIS)*, 2015, pp. 1–6, doi: [10.1109/MilCIS.2015.7348942](https://doi.org/10.1109/MilCIS.2015.7348942) | بيانات | 2 |
 
@@ -90,6 +95,8 @@ updated: 2026-12-24
 
 مفيدة للفهم، وما نعتمدوش عليها كمرجع أساسي:
 
+- Pietikäinen, "flowlint: Auditing network intrusion detection datasets from the feature table alone," [arXiv:2612.12931](https://arxiv.org/abs/2612.12931). فيه shortcut حجم الحزم في الداتا المصححة، وتأكدنا منه على عينتنا.
+- Zaro, "Adversarial Robustness Is Not Zero-Day Generalization," [arXiv:2611.00713](https://arxiv.org/abs/2611.00713). على نفس داتنا المصححة: كشف هجوم ما شافاش الموديل 76.2% لـ RF و40.2% لـ XGBoost، بنسبة إنذار كاذب 1%.
 - Gelman et al., "That Escalated Quickly: An ML Framework for Alert Prioritization," [arXiv:2302.06648](https://arxiv.org/abs/2302.06648). يستعمل time split ويحذر من الـ random split.
 - Ndichu et al., "AI-Driven Security Alert Screening and Alert Fatigue Mitigation in Security Operations Centers: A Survey," [arXiv:2605.08316](https://arxiv.org/abs/2605.08316). راجعوا 87 دراسة أساسية، ولقوا الاختبار بين بيئات مختلفة في دراسة وحدة بس.
 - Jalalvand et al., "Adaptive alert prioritisation in security operations centres via learning to defer with human feedback," [arXiv:2506.18462](https://arxiv.org/abs/2506.18462). يستعمل CICIDS2017.
