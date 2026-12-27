@@ -17,7 +17,7 @@ Read this file first. It is the current truth for the project. If another file d
 
 ## Do not confuse it with the old project
 
-An earlier idea, "Autonomous AI-Driven SOAR & Threat Hunting SOC", was replaced. Do not bring in Proxmox, Wazuh, Shuffle, MISP, TheHive, Suricata, Kali, Isolation Forest, or automated blocking. The `99 Archive/` folder holds that old idea and replaced files. Nothing in it is current.
+An earlier idea, "Autonomous AI-Driven SOAR & Threat Hunting SOC", was replaced. Do not bring in Proxmox, Wazuh, Shuffle, MISP, TheHive, Suricata, Isolation Forest, or automated blocking. Kali Linux is allowed only as a source of tools for collecting the team's own mini dataset (decision P7, supervisor request 2026-12-27). The `99 Archive/` folder holds that old idea and replaced files. Nothing in it is current.
 
 **Out of scope:** live traffic capture by the system, traffic collection without permission, malware execution, automatic firewall blocking, full SIEM deployment, incident containment, production-readiness claims.
 
@@ -32,11 +32,13 @@ These file names are the planned design (architecture v3). No code for them was 
 ## Current status (2026-12-27)
 
 - Done: architecture diagram v3, workflow slides, cleaning of the original dataset (2026-12-20), and cleaning of the **corrected** dataset (Kaggle, 2026-12-27, all 17 validation checks passed).
-- Dataset change: the team switched to the corrected CIC-IDS2017 on 2026-12-27 (decision P6). The supervisor's confirmation is still pending. The thesis must tell this story: `03 Data & ML/Corrected Dataset.md`.
-- Next: decide the split (Q1), then a separate split notebook.
+- Dataset change: the team switched to the corrected CIC-IDS2017 on 2026-12-27 (decision P6) and the supervisor approved it the same day, on the condition that Chapter 4 names the dataset source. The thesis must tell this story: `03 Data & ML/Corrected Dataset.md`.
+- Next: agree a weekly meeting with the supervisor, decide the split (Q1), then a separate split notebook and training. In parallel, plan the mini dataset (P4).
 - No evidence found yet of: split, training, calibration, SHAP, ranking, dashboard, evaluation. No model results exist in these files. Never invent any.
 
-## What the supervisor wants (clarified by the team 2026-12-24)
+## What the supervisor wants (2026-12-24 and 2026-12-27)
+
+Latest reply (2026-12-27), full text in `01 Project/Supervisor Notes.md`: use the corrected dataset, name its source in Chapter 4, collect a mini dataset with tools available in Kali Linux, run the system on it, document how the traffic was captured, and hold a weekly meeting.
 
 In normal operation, new flows arrive without a label ("dark area"). The system must classify and label them. After the system works, the team will record a small flow dataset from its own devices, in the same format as CIC-IDS2017, and test the system with it (decision P4). Open details, including feature-name differences in CICFlowMeter: Q8 in `04 Decisions/Open Questions.md`. The system is decision support: it labels and ranks, the analyst reviews.
 
@@ -77,7 +79,7 @@ In normal operation, new flows arrive without a label ("dark area"). The system 
 10. Name Kaggle notebooks `AI-SOC Guardian | NN Stage Name` and add each one to the Kaggle collection `AI-SOC Guardian` (website only, the CLI cannot do it). In notebooks, write Arabic text as full HTML inside `<div dir="rtl">` with no blank lines; Kaggle does not render Markdown inside a div. Write every notebook for a reader from outside the project (team request, 2026-12-27): define each term, explain every table and figure ("how to read it", "what we found"), use Arabic table headings, and comment the code.
 11. Files in `08 Documentation/Examples/` are other people's theses. Use them for structure and format only. Never copy their text or figures, and never treat their content as project information.
 12. The thesis is in English, has seven chapters, and uses IEEE references for now. Cite only sources listed in `06 References/References.md`, using their keys in drafts. Read the cited part of a source before making a claim from it. Never invent a reference.
-13. The project uses the corrected CIC-IDS2017 (Liu2022). Do not mix its numbers with the original dataset's numbers. The supervisor has not confirmed the change yet, so do not write that the supervisor approved it.
+13. The project uses the corrected CIC-IDS2017 (Liu2022). Do not mix its numbers with the original dataset's numbers.
 14. Never promise the same performance on every dataset. Published cross-dataset results drop sharply. Report results on other networks separately, before and after any adaptation.
 15. The fixes in `04 Decisions/Project Review.md` are proposals, and its simulated numbers are not project results. Read R1 to R3 before working on the split, alerts, or ranking.
 
@@ -108,7 +110,7 @@ Each attack type occurs on only one day, except port scanning, which has two nam
 | Why the dataset changed, and what is different | `03 Data & ML/Corrected Dataset.md` |
 | Original dataset results (replaced) | `03 Data & ML/Original Dataset.md` |
 | Draft thesis text about the dataset change | `08 Documentation/Chapter 3 - Dataset Section.md` |
-| Draft message to the supervisor (not sent) | `01 Project/Message to Supervisor.md` |
+| Message to the supervisor about the dataset (answered) | `01 Project/Message to Supervisor.md` |
 | Comparison with similar papers | `06 References/Literature Matrix.md` |
 | Chapter 1 outline and sample | `08 Documentation/Chapter 1 - Introduction.md` |
 | Thesis structure | `08 Documentation/Thesis Plan.md` |

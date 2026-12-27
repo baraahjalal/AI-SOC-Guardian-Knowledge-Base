@@ -1,13 +1,13 @@
 ---
 tags: [data, decision]
-status: adopted-by-team
+status: approved
 updated: 2026-12-27
 ---
 
 # Corrected Dataset
 
-> [!note] قرار الفريق، 2026-12-27
-> انتقلنا للنسخة المصححة (P6 في [[Decision Log]]). تأكيد المشرف مازال ما وصلش، والرسالة في [[Message to Supervisor]]. الأرقام الحالية في [[Dataset and Cleaning]].
+> [!note] معتمد، 2026-12-27
+> انتقلنا للنسخة المصححة (P6 في [[Decision Log]]). وافق المشرف في نفس اليوم، بشرط نذكروا المصدر في الفصل 4 ([[Supervisor Notes]]). الأرقام الحالية في [[Dataset and Cleaning]].
 
 ## علاش بدلنا؟
 

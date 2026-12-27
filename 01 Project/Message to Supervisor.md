@@ -1,12 +1,13 @@
 ---
 tags: [project, supervisor]
-status: draft
+status: answered
 updated: 2026-12-27
 ---
 
 # Message to Supervisor
 
-> [!note] مسودة، ما انبعثتش
+> [!success] المشرف رد يوم 2026-12-27 ووافق
+> الرد كامل في [[Supervisor Notes]].
 
 ## الرسالة القصيرة (هذي اللي تنبعت)
 
