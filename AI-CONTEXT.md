@@ -33,6 +33,7 @@ These file names are the planned design (architecture v3). No code for them was 
 
 - Done: architecture diagram v3, workflow slides, cleaning of the original dataset (2026-12-20), and cleaning of the **corrected** dataset (Kaggle, 2026-12-27, all 17 validation checks passed).
 - Dataset change: the team switched to the corrected CIC-IDS2017 on 2026-12-27 (decision P6) and the supervisor approved it the same day, on the condition that Chapter 4 names the dataset source. The thesis must tell this story: `03 Data & ML/Corrected Dataset.md`.
+- Alternatives were reviewed on 2026-12-27 and the team decided to keep the corrected CIC-IDS2017 as the main dataset (P8). Do not propose replacing it again without new evidence. The comparison uses published evidence only: never write that the project tested the alternatives or that this dataset gives higher scores.
 - Next: agree a weekly meeting with the supervisor, decide the split (Q1), then a separate split notebook and training. In parallel, plan the mini dataset (P4).
 - No evidence found yet of: split, training, calibration, SHAP, ranking, dashboard, evaluation. No model results exist in these files. Never invent any.
 
@@ -61,7 +62,7 @@ In normal operation, new flows arrive without a label ("dark area"). The system 
 - Rows are ordered by `flow_end` (`Timestamp` + `Flow Duration`), which is the arrival order for replay and FIFO.
 - Train only on `use_for_training = True` and only on the columns listed in `feature_columns.json`. Never let one `pattern_id` appear in both train and test.
 - `Protocol`, `ICMP Code` and `ICMP Type` are nominal codes, not quantities.
-- Known shortcut: packets above 1,514 bytes appear in almost all DoS Hulk, GoldenEye and DDoS rows and in about 1 of 7 benign rows, because of how the traffic was captured. Always report results with and without the packet-length features.
+- Known shortcut: packets above 1,514 bytes appear in almost all DoS Hulk, GoldenEye and DDoS rows and in about 1 of 7 benign rows, because of how the traffic was captured. Decision P9: train every model twice, with all 82 features and without the 16 packet-size features, and report both results. Details: `03 Data & ML/Models and Evaluation.md`.
 - IP addresses and ports are in a separate metadata file that contains no labels.
 - Raw dataset on Kaggle: `ernie55ernie/improved-cicids2017-and-csecicids2018`, folder `CICIDS2017_improved` only. Its files match the official archive by CRC32.
 - **Previous dataset (replaced):** original CIC-IDS2017, `chethuhn/network-intrusion-dataset`, 2,830,743 raw and 2,232,624 clean rows, 76 features. Use its numbers only for comparison: `03 Data & ML/Original Dataset.md`. `07 Sources/results/` belongs to it.
@@ -108,7 +109,7 @@ Each attack type occurs on only one day, except port scanning, which has two nam
 | Kaggle notebooks and which one is current | `03 Data & ML/Kaggle.md` |
 | Models, ranking, metrics | `03 Data & ML/Models and Evaluation.md` |
 | Verified references and how much of each was read | `06 References/References.md` |
-| Dataset alternatives compared (proposal) | `03 Data & ML/Dataset Options.md` |
+| Dataset alternatives compared, and why we kept ours | `03 Data & ML/Dataset Options.md` |
 | Why the dataset changed, and what is different | `03 Data & ML/Corrected Dataset.md` |
 | Original dataset results (replaced) | `03 Data & ML/Original Dataset.md` |
 | Draft thesis text about the dataset change | `08 Documentation/Chapter 3 - Dataset Section.md` |
