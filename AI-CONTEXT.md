@@ -74,7 +74,7 @@ In normal operation, new flows arrive without a label ("dark area"). The system 
 7. Never report accuracy alone.
 8. SHAP shows what influenced the model, not what caused the attack.
 9. Say "replay", not "real-time".
-10. Name Kaggle notebooks `AI-SOC Guardian | NN Stage Name` and add each one to the Kaggle collection `AI-SOC Guardian` (website only, the CLI cannot do it). In notebooks, write Arabic text as full HTML inside `<div dir="rtl">` with no blank lines; Kaggle does not render Markdown inside a div.
+10. Name Kaggle notebooks `AI-SOC Guardian | NN Stage Name` and add each one to the Kaggle collection `AI-SOC Guardian` (website only, the CLI cannot do it). In notebooks, write Arabic text as full HTML inside `<div dir="rtl">` with no blank lines; Kaggle does not render Markdown inside a div. Write every notebook for a reader from outside the project (team request, 2026-12-27): define each term, explain every table and figure ("how to read it", "what we found"), use Arabic table headings, and comment the code.
 11. Files in `08 Documentation/Examples/` are other people's theses. Use them for structure and format only. Never copy their text or figures, and never treat their content as project information.
 12. The thesis is in English, has seven chapters, and uses IEEE references for now. Cite only sources listed in `06 References/References.md`, using their keys in drafts. Read the cited part of a source before making a claim from it. Never invent a reference.
 13. The project uses the corrected CIC-IDS2017 (Liu2022). Do not mix its numbers with the original dataset's numbers. The supervisor has not confirmed the change yet, so do not write that the supervisor approved it.
