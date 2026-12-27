@@ -30,6 +30,7 @@ updated: 2026-12-27
 
 - [ ] الموافقة على الأدوات المقترحة: Zotero، أربع مهارات، وOpenAlex ([[Tools and Skills]])
 - [ ] إضافة الـ notebook الجديدة للـ Collection في Kaggle (تحتاج تسجيل دخول في الموقع، [[Kaggle]])
+- [ ] عمل Kaggle Group للزميلات ومشاركة الـ notebooks معاها، بدل مشاركة الـ Collection ([[Kaggle]])
 - [ ] مراجعة نص الداتا للفصل 3 ([[Chapter 3 - Dataset Section]])
 - [ ] الموافقة على نقاط الفصل 1 وأسلوب القسم 1.1 ([[Chapter 1 - Introduction]])
 - [ ] معادلة سياسة C وطريقة تحديد الـ criticality (Q2 وQ3)

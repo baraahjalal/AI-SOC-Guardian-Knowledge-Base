@@ -32,6 +32,12 @@ updated: 2026-12-27
 
 كل notebook جديد لازم ينضاف ليه: من **Your Work** يتحدد الـ notebook، وبعدها أيقونة المجلد، وبعدها `AI-SOC Guardian`. الإضافة من الموقع بس، أداة Kaggle ما تدعمهاش.
 
+### مشاركة الزميلات
+
+الـ Collection تنظيم شخصي داخل صفحة Your Work الخاصة، وما لقيناش في مصادر Kaggle الرسمية طريقة لمشاركتها مع أشخاص (2026-12-27، بدون تجربة من داخل الحساب).
+
+البديل الرسمي: [Kaggle Groups](https://www.kaggle.com/docs/groups). مجموعة خاصة بدعوة، تنضاف مرة وحدة كـ collaborator لكل notebook، بصلاحية Can View أو Can Edit أو Can Administrate. كل notebook جديد يحتاج مشاركة مع المجموعة. **لسه ما انعملتش.**
+
 ## التحقق
 
 - **الـ notebook المعتمد (Corrected):** تشغيلين يوم 2026-12-27 عطوا نفس SHA-256 للملف النظيف وللـ metadata. الكود المنشور مطابق لـ [[01-data-cleaning-corrected.ipynb]]. التشغيل ياخذ حوالي 3 دقائق.
