@@ -1,7 +1,7 @@
 ---
 tags: [data, decision-support]
 status: proposal
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # Corrected Dataset
@@ -15,7 +15,23 @@ updated: 2026-12-24
 
 - المصدر الرسمي: https://intrusion-detection.distrinet-research.be/CNS2022/ (ملف `CICIDS2017_improved.zip`، 328 MB)
 - الأداة المصلحة: https://github.com/GintsEngelen/CICFlowMeter
-- نسخة على Kaggle: `ernie55ernie/improved-cicids2017-and-csecicids2018`. أحجام الملفات الخمسة مطابقة للرسمي، والمحتوى نفسه مازال ما تفحصش.
+- نسخة عامة على Kaggle: [ernie55ernie/improved-cicids2017-and-csecicids2018](https://www.kaggle.com/datasets/ernie55ernie/improved-cicids2017-and-csecicids2018). نستعملوا مجلد `CICIDS2017_improved` بس.
+
+## فحص نسخة Kaggle (2026-12-27)
+
+أحجام الملفات الخمسة مطابقة للرسمي بالبايت. المحتوى يتأكد بالـ CRC32 في أول خلية من الـ notebook. القيم هذي مقروءة من ملف الـ zip الرسمي:
+
+| الملف | الحجم (bytes) | CRC32 الرسمي |
+|---|---|---|
+| friday.csv | 285,188,226 | `2acdecd2` |
+| monday.csv | 207,875,155 | `e08d4445` |
+| thursday.csv | 189,519,159 | `fe95440c` |
+| tuesday.csv | 178,397,720 | `df090cf7` |
+| wednesday.csv | 291,290,505 | `f5b1c8f4` |
+
+نسخ ثانية على Kaggle ما نستعملوهاش: `sonaxx/cicids2017-engelen-corrected` و`bertvankeulen/cicids-2017` أحجامها مختلفة عن الرسمي، و`sayyadsabiha/cleaned-improved-cicids2017` و`francescocucinella21/cicids2017-improved-preprocessed` معدلات من ناس ثانية.
+
+رخصة نسخة Kaggle مكتوبة "other"، وما لقيناش رخصة في صفحة التحميل الرسمية. نذكروا Liu2022 كمصدر.
 
 ## الفرق على مشروعنا
 
