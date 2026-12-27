@@ -13,7 +13,7 @@ Read this file first. It is the current truth for the project. If another file d
 
 **Type:** Bachelor's graduation project (software engineering). The proposal file says "MSc"; that label is wrong.
 
-**In one paragraph:** An offline research prototype in Python. It trains classifiers on labeled network flows from CIC-IDS2017, replays flows from CSV, raises an alert when the calibrated malicious probability reaches a threshold, explains alerts with SHAP, ranks the same alerts under three policies, and shows the ranked queue in a Streamlit dashboard.
+**In one paragraph:** An offline research prototype in Python. It trains classifiers on labeled network flows from the corrected version of CIC-IDS2017, replays flows from CSV, raises an alert when the calibrated malicious probability reaches a threshold, explains alerts with SHAP, ranks the same alerts under three policies, and shows the ranked queue in a Streamlit dashboard.
 
 ## Do not confuse it with the old project
 
@@ -29,42 +29,45 @@ Replay (every run): `replay.py` -> `predict.py` -> `alerts.py` -> `explain.py` -
 
 These file names are the planned design (architecture v3). No code for them was found on the student's computer or Kaggle account as of 2026-12-24.
 
-## Current status (2026-12-24)
+## Current status (2026-12-27)
 
-- Done: architecture diagram v3, workflow slides, dataset cleaning (run on Kaggle 2026-12-20, all validation checks passed; three runs gave the same SHA-256).
-- Next: decide between the original and the corrected dataset (Q10), then a separate split notebook.
+- Done: architecture diagram v3, workflow slides, cleaning of the original dataset (2026-12-20), and cleaning of the **corrected** dataset (Kaggle, 2026-12-27, all 17 validation checks passed).
+- Dataset change: the team switched to the corrected CIC-IDS2017 on 2026-12-27 (decision P6). The supervisor's confirmation is still pending. The thesis must tell this story: `03 Data & ML/Corrected Dataset.md`.
+- Next: decide the split (Q1), then a separate split notebook.
 - No evidence found yet of: split, training, calibration, SHAP, ranking, dashboard, evaluation. No model results exist in these files. Never invent any.
 
 ## What the supervisor wants (clarified by the team 2026-12-24)
 
 In normal operation, new flows arrive without a label ("dark area"). The system must classify and label them. After the system works, the team will record a small flow dataset from its own devices, in the same format as CIC-IDS2017, and test the system with it (decision P4). Open details, including feature-name differences in CICFlowMeter: Q8 in `04 Decisions/Open Questions.md`. The system is decision support: it labels and ranks, the analyst reviews.
 
-## Dataset facts (from `cleaning_report.json`)
+## Dataset facts (current: corrected CIC-IDS2017)
 
 | Item | Value |
 |---|---|
-| Source | CIC-IDS2017, 8 CSV files |
-| Raw rows | 2,830,743 |
-| Clean rows | 2,232,624 |
-| Benign / malicious | 1,896,402 / 336,222 (15.1% malicious) |
-| Features | 76 |
-| Removed: exact duplicates | 594,712 |
-| Removed: NaN or infinite | 2,867 |
-| Removed: conflicting labels | 540 |
+| Source | Corrected CIC-IDS2017 (Liu2022), 5 CSV files, one per day |
+| Raw rows | 2,099,976 |
+| Clean rows | 2,099,971 (5 zero-duration rows removed) |
+| Benign / malicious | 1,594,540 / 505,431 (24.1% malicious) |
+| Attempted flows relabelled Benign | 11,979 |
+| Repeated-pattern rows | 384,760, flagged and not removed |
+| Label-conflict rows | 2,678, flagged and not removed |
+| `use_for_training` rows | 1,715,197 |
+| Features | 82 |
 | Random seed | 42 |
 
-- `Destination Port` is kept in a separate metadata file, not used as a feature.
-- This version of the dataset has no IP addresses and no timestamps. Order inside a session is unknown.
-- 8 features are constant across the whole dataset. They were kept on purpose; selection must be decided on training data only.
-- Raw dataset on Kaggle: `chethuhn/network-intrusion-dataset`. Do not use `dhoogla/cicids2017`; it is a different version.
-- Cleaned file: `cicids2017_clean.parquet`, in the output of the Kaggle notebook `baraaharebi/ai-soc-guardian-01-data-cleaning`. It is not on the student's computer.
-- Ordered feature list: `07 Sources/results/feature_columns.json`.
+- Clean file: `cicids2017_corrected_clean.parquet`, in the output of the private Kaggle notebook `baraaharebi/ai-soc-guardian-01-data-cleaning-corrected`. It is not on the student's computer.
+- Rows are ordered by `flow_end` (`Timestamp` + `Flow Duration`), which is the arrival order for replay and FIFO.
+- Train only on `use_for_training = True` and only on the columns listed in `feature_columns.json`. Never let one `pattern_id` appear in both train and test.
+- `Protocol`, `ICMP Code` and `ICMP Type` are nominal codes, not quantities.
+- IP addresses and ports are in a separate metadata file that contains no labels.
+- Raw dataset on Kaggle: `ernie55ernie/improved-cicids2017-and-csecicids2018`, folder `CICIDS2017_improved` only. Its files match the official archive by CRC32.
+- **Previous dataset (replaced):** original CIC-IDS2017, `chethuhn/network-intrusion-dataset`, 2,830,743 raw and 2,232,624 clean rows, 76 features. Use its numbers only for comparison: `03 Data & ML/Original Dataset.md`. `07 Sources/results/` belongs to it.
 
 ## Rules that must not be broken
 
 1. Split first, then fit imputation, scaling, selection, and rebalancing on training data only.
 2. Prefer a split by session or day. Do not use a random stratified 70/15/15 split as the main result. A random split is only the comparison case in experiment E2.
-3. Never use `Label`, `is_malicious`, `session`, `day`, `flow_uid`, or `Destination Port` as model features.
+3. Never use labels (`Label`, `attack_family`, `is_malicious`, `label_original`, `attempted_category`), identifiers (`flow_uid`, `day`, `flow_start`, `flow_end`, IPs, ports), or flags (`pattern_id`, `label_conflict`, `use_for_training`) as model features.
 4. Never feed true labels into the ranking. Labels are for evaluation only.
 5. Calibrate on records held out from model fitting. Choose the threshold on validation predictions.
 6. Label simulated asset criticality as simulated.
@@ -74,13 +77,13 @@ In normal operation, new flows arrive without a label ("dark area"). The system 
 10. Name Kaggle notebooks `AI-SOC Guardian | NN Stage Name` and add each one to the Kaggle collection `AI-SOC Guardian` (website only, the CLI cannot do it). In notebooks, write Arabic text as full HTML inside `<div dir="rtl">` with no blank lines; Kaggle does not render Markdown inside a div.
 11. Files in `08 Documentation/Examples/` are other people's theses. Use them for structure and format only. Never copy their text or figures, and never treat their content as project information.
 12. The thesis is in English, has seven chapters, and uses IEEE references for now. Cite only sources listed in `06 References/References.md`, using their keys in drafts. Read the cited part of a source before making a claim from it. Never invent a reference.
-13. The original CIC-IDS2017 files have published errors in flows and labels that our cleaning does not fix. State this as a limitation. Whether to switch to the corrected version (Liu2022) is open: Q10. Switching is recommended but not approved; do not treat it as decided. Details: `03 Data & ML/Corrected Dataset.md`.
+13. The project uses the corrected CIC-IDS2017 (Liu2022). Do not mix its numbers with the original dataset's numbers. The supervisor has not confirmed the change yet, so do not write that the supervisor approved it.
 14. Never promise the same performance on every dataset. Published cross-dataset results drop sharply. Report results on other networks separately, before and after any adaptation.
 15. The fixes in `04 Decisions/Project Review.md` are proposals, and its simulated numbers are not project results. Read R1 to R3 before working on the split, alerts, or ranking.
 
 ## Split problem to know before advising
 
-Each attack type occurs in only one session. PortScan, for example, is only in FRI_PS, and DDoS only in FRI_DD. Holding out a whole session therefore tests on attack types the model never saw. Monday is benign only. The split strategy is still open: see `04 Decisions/Open Questions.md`.
+Each attack type occurs on only one day, except port scanning, which has two names: `Infiltration - Portscan` (Thursday) and `Portscan` (Friday). `attack_family` merges them. Holding out a whole day therefore tests on attack types the model never saw. Monday is benign only. The corrected dataset has timestamps, so a time-based split inside each attack is now possible. The split strategy is still open: see `04 Decisions/Open Questions.md`.
 
 ## How to work with the student
 
@@ -102,7 +105,9 @@ Each attack type occurs in only one session. PortScan, for example, is only in F
 | Kaggle notebooks and which one is current | `03 Data & ML/Kaggle.md` |
 | Models, ranking, metrics | `03 Data & ML/Models and Evaluation.md` |
 | Verified references and how much of each was read | `06 References/References.md` |
-| Corrected dataset: differences and steps (proposal) | `03 Data & ML/Corrected Dataset.md` |
+| Why the dataset changed, and what is different | `03 Data & ML/Corrected Dataset.md` |
+| Original dataset results (replaced) | `03 Data & ML/Original Dataset.md` |
+| Draft thesis text about the dataset change | `08 Documentation/Chapter 3 - Dataset Section.md` |
 | Draft message to the supervisor (not sent) | `01 Project/Message to Supervisor.md` |
 | Comparison with similar papers | `06 References/Literature Matrix.md` |
 | Chapter 1 outline and sample | `08 Documentation/Chapter 1 - Introduction.md` |

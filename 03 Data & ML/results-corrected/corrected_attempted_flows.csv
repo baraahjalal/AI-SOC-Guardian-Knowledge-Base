@@ -1,0 +1,24 @@
+attack,attempted_category,flows,meaning
+Botnet,1,4067,Port/System closed
+DoS GoldenEye,0,80,No payload sent by attacker
+DoS Hulk,0,579,No payload sent by attacker
+DoS Hulk,4,2,Attack artefact
+DoS Slowhttptest,0,563,No payload sent by attacker
+DoS Slowhttptest,4,1,Attack artefact
+DoS Slowhttptest,6,2804,Target system unresponsive
+DoS Slowloris,0,1705,No payload sent by attacker
+DoS Slowloris,2,3,Attack startup/teardown artefact
+DoS Slowloris,4,1,Attack artefact
+DoS Slowloris,5,138,Attack implemented incorrectly
+FTP-Patator,0,10,No payload sent by attacker
+FTP-Patator,2,2,Attack startup/teardown artefact
+Infiltration,0,42,No payload sent by attacker
+Infiltration,2,3,Attack startup/teardown artefact
+SSH-Patator,3,27,No malicious payload
+Web Attack - Brute Force,0,1214,No payload sent by attacker
+Web Attack - Brute Force,2,7,Attack startup/teardown artefact
+Web Attack - Brute Force,4,71,Attack artefact
+Web Attack - SQL Injection,0,1,No payload sent by attacker
+Web Attack - SQL Injection,2,4,Attack startup/teardown artefact
+Web Attack - XSS,0,651,No payload sent by attacker
+Web Attack - XSS,2,4,Attack startup/teardown artefact

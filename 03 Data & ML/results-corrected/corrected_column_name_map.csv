@@ -1,0 +1,83 @@
+corrected_name,original_name,status
+Protocol,,new
+Flow Duration,Flow Duration,same
+Total Fwd Packet,Total Fwd Packets,renamed
+Total Bwd packets,Total Backward Packets,renamed
+Total Length of Fwd Packet,Total Length of Fwd Packets,renamed
+Total Length of Bwd Packet,Total Length of Bwd Packets,renamed
+Fwd Packet Length Max,Fwd Packet Length Max,same
+Fwd Packet Length Min,Fwd Packet Length Min,same
+Fwd Packet Length Mean,Fwd Packet Length Mean,same
+Fwd Packet Length Std,Fwd Packet Length Std,same
+Bwd Packet Length Max,Bwd Packet Length Max,same
+Bwd Packet Length Min,Bwd Packet Length Min,same
+Bwd Packet Length Mean,Bwd Packet Length Mean,same
+Bwd Packet Length Std,Bwd Packet Length Std,same
+Flow Bytes/s,Flow Bytes/s,same
+Flow Packets/s,Flow Packets/s,same
+Flow IAT Mean,Flow IAT Mean,same
+Flow IAT Std,Flow IAT Std,same
+Flow IAT Max,Flow IAT Max,same
+Flow IAT Min,Flow IAT Min,same
+Fwd IAT Total,Fwd IAT Total,same
+Fwd IAT Mean,Fwd IAT Mean,same
+Fwd IAT Std,Fwd IAT Std,same
+Fwd IAT Max,Fwd IAT Max,same
+Fwd IAT Min,Fwd IAT Min,same
+Bwd IAT Total,Bwd IAT Total,same
+Bwd IAT Mean,Bwd IAT Mean,same
+Bwd IAT Std,Bwd IAT Std,same
+Bwd IAT Max,Bwd IAT Max,same
+Bwd IAT Min,Bwd IAT Min,same
+Fwd PSH Flags,Fwd PSH Flags,same
+Bwd PSH Flags,Bwd PSH Flags,same
+Fwd URG Flags,Fwd URG Flags,same
+Bwd URG Flags,Bwd URG Flags,same
+Fwd RST Flags,,new
+Bwd RST Flags,,new
+Fwd Header Length,Fwd Header Length,same
+Bwd Header Length,Bwd Header Length,same
+Fwd Packets/s,Fwd Packets/s,same
+Bwd Packets/s,Bwd Packets/s,same
+Packet Length Min,Min Packet Length,renamed
+Packet Length Max,Max Packet Length,renamed
+Packet Length Mean,Packet Length Mean,same
+Packet Length Std,Packet Length Std,same
+Packet Length Variance,Packet Length Variance,same
+FIN Flag Count,FIN Flag Count,same
+SYN Flag Count,SYN Flag Count,same
+RST Flag Count,RST Flag Count,same
+PSH Flag Count,PSH Flag Count,same
+ACK Flag Count,ACK Flag Count,same
+URG Flag Count,URG Flag Count,same
+CWR Flag Count,CWE Flag Count,renamed
+ECE Flag Count,ECE Flag Count,same
+Down/Up Ratio,Down/Up Ratio,same
+Average Packet Size,Average Packet Size,same
+Fwd Segment Size Avg,Avg Fwd Segment Size,renamed
+Bwd Segment Size Avg,Avg Bwd Segment Size,renamed
+Fwd Bytes/Bulk Avg,Fwd Avg Bytes/Bulk,renamed
+Fwd Packet/Bulk Avg,Fwd Avg Packets/Bulk,renamed
+Fwd Bulk Rate Avg,Fwd Avg Bulk Rate,renamed
+Bwd Bytes/Bulk Avg,Bwd Avg Bytes/Bulk,renamed
+Bwd Packet/Bulk Avg,Bwd Avg Packets/Bulk,renamed
+Bwd Bulk Rate Avg,Bwd Avg Bulk Rate,renamed
+Subflow Fwd Packets,Subflow Fwd Packets,same
+Subflow Fwd Bytes,Subflow Fwd Bytes,same
+Subflow Bwd Packets,Subflow Bwd Packets,same
+Subflow Bwd Bytes,Subflow Bwd Bytes,same
+FWD Init Win Bytes,Init_Win_bytes_forward,renamed
+Bwd Init Win Bytes,Init_Win_bytes_backward,renamed
+Fwd Act Data Pkts,act_data_pkt_fwd,renamed
+Fwd Seg Size Min,min_seg_size_forward,renamed
+Active Mean,Active Mean,same
+Active Std,Active Std,same
+Active Max,Active Max,same
+Active Min,Active Min,same
+Idle Mean,Idle Mean,same
+Idle Std,Idle Std,same
+Idle Max,Idle Max,same
+Idle Min,Idle Min,same
+ICMP Code,,new
+ICMP Type,,new
+Total TCP Flow Time,,new

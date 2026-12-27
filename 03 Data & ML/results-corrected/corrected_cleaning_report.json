@@ -1,0 +1,82 @@
+{
+  "project": "AI-SOC Guardian",
+  "dataset": "CIC-IDS2017 corrected version (Liu et al., 2022), 5 CSV files",
+  "source": "https://intrusion-detection.distrinet-research.be/CNS2022/",
+  "kaggle_input": "ernie55ernie/improved-cicids2017-and-csecicids2018",
+  "input_crc32": {
+    "monday.csv": "e08d4445",
+    "tuesday.csv": "df090cf7",
+    "wednesday.csv": "f5b1c8f4",
+    "thursday.csv": "fe95440c",
+    "friday.csv": "2acdecd2"
+  },
+  "started_utc": "2026-12-27T18:07:31+00:00",
+  "finished_utc": "2026-12-27T18:10:14+00:00",
+  "versions": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.0",
+    "pyarrow": "23.0.1"
+  },
+  "decisions": {
+    "attempted_flows": "relabelled as Benign (authors' recommendation when in doubt)",
+    "row_order": "flow_end",
+    "repeated_patterns": "flagged, not removed",
+    "label_conflicts": "flagged, not removed"
+  },
+  "counts": {
+    "raw_rows": 2099976,
+    "clean_rows": 2099971,
+    "n_features": 82,
+    "benign": 1594540,
+    "malicious": 505431,
+    "attempted_to_benign": 11979,
+    "non_finite_removed": 5,
+    "duplicate_events_removed": 0,
+    "repeated_pattern_rows": 384760,
+    "label_conflict_rows": 2678,
+    "patterns_in_more_than_one_day": 48158,
+    "use_for_training_rows": 1715197,
+    "use_for_training_malicious": 282293
+  },
+  "audit": {
+    "header_length_overflow_rows": {
+      "Fwd Header Length": 461,
+      "Bwd Header Length": 657
+    },
+    "constant_features": [],
+    "practically_identical_pairs": [
+      [
+        "Fwd Packet Length Mean",
+        "Fwd Segment Size Avg"
+      ],
+      [
+        "Bwd Packet Length Mean",
+        "Bwd Segment Size Avg"
+      ],
+      [
+        "Packet Length Mean",
+        "Average Packet Size"
+      ]
+    ],
+    "hulk_rule_recall_pct": 99.93,
+    "hulk_rule_precision_pct": 63.59,
+    "attacker_ip_flows_labelled_benign": 4128
+  },
+  "clean_file": {
+    "name": "cicids2017_corrected_clean.parquet",
+    "sha256": "dac74bd6c152b619e871b70a598a3a0fbcd506ecc0158500d4ac0ce6f08fafc7",
+    "size_MB": 331.5
+  },
+  "metadata_file": {
+    "name": "cicids2017_corrected_metadata.parquet",
+    "sha256": "ddeea9adf04a13c4c8a9dc5df65f166558267267f6c91e71bfacb80e5ba1494b",
+    "size_MB": 74.7
+  },
+  "validation_checks": {
+    "passed": 17,
+    "total": 17
+  }
+}

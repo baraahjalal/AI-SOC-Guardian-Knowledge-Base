@@ -13,7 +13,7 @@ source: "architecture-v3.drawio, workflow-diagrams.pptx"
 
 | المكون | Input | Output |
 |---|---|---|
-| `data/raw` | CIC-IDS2017 CSVs | الداتا الخام |
+| `data/raw` | CIC-IDS2017 CSVs (النسخة المصححة، P6) | الداتا الخام |
 | `preprocess.py` | الداتا الخام | داتا نظيفة ومقسمة، مع fit على train فقط |
 | `train.py` | train وvalidation | 3 موديلات مع calibration |
 | `models/` | الموديل المختار | model, pipeline, calibration, threshold |

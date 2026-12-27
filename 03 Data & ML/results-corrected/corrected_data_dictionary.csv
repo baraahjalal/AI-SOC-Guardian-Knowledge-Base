@@ -1,0 +1,95 @@
+column,role,dtype,nominal,min,max,n_unique,original_name,status
+flow_uid,id,object,False,,,2099971,,
+day,id,object,False,,,5,,
+flow_start,id,datetime64[ns],False,,,2077006,,
+flow_end,id,datetime64[ns],False,,,2071529,,
+Protocol,feature,int8,True,0.0,17.0,4,,new
+Flow Duration,feature,int32,False,1.0,119999998.0,868017,Flow Duration,same
+Total Fwd Packet,feature,int32,False,0.0,219759.0,1447,Total Fwd Packets,renamed
+Total Bwd packets,feature,int32,False,0.0,291922.0,1756,Total Backward Packets,renamed
+Total Length of Fwd Packet,feature,int32,False,0.0,12870252.0,17211,Total Length of Fwd Packets,renamed
+Total Length of Bwd Packet,feature,int32,False,0.0,655452323.0,63403,Total Length of Bwd Packets,renamed
+Fwd Packet Length Max,feature,int16,False,0.0,24820.0,5262,Fwd Packet Length Max,same
+Fwd Packet Length Min,feature,int16,False,0.0,1472.0,200,Fwd Packet Length Min,same
+Fwd Packet Length Mean,feature,float64,False,0.0,5775.5,118942,Fwd Packet Length Mean,same
+Fwd Packet Length Std,feature,float64,False,0.0,7116.541297564128,231909,Fwd Packet Length Std,same
+Bwd Packet Length Max,feature,int16,False,0.0,19530.0,4835,Bwd Packet Length Max,same
+Bwd Packet Length Min,feature,int16,False,0.0,1983.0,461,Bwd Packet Length Min,same
+Bwd Packet Length Mean,feature,float64,False,0.0,4370.686524002315,159872,Bwd Packet Length Mean,same
+Bwd Packet Length Std,feature,float64,False,0.0,6715.738331213727,230299,Bwd Packet Length Std,same
+Flow Bytes/s,feature,float64,False,0.0,253000000.0,1375060,Flow Bytes/s,same
+Flow Packets/s,feature,float64,False,0.0250000895836543,3000000.0,1002314,Flow Packets/s,same
+Flow IAT Mean,feature,float64,False,0.5,69000029.0,1045672,Flow IAT Mean,same
+Flow IAT Std,feature,float64,False,0.0,84819214.85657084,1139650,Flow IAT Std,same
+Flow IAT Max,feature,int32,False,1.0,119999735.0,683331,Flow IAT Max,same
+Flow IAT Min,feature,int32,False,0.0,69000029.0,101484,Flow IAT Min,same
+Fwd IAT Total,feature,int32,False,0.0,119999998.0,781026,Fwd IAT Total,same
+Fwd IAT Mean,feature,float64,False,0.0,119999570.0,851849,Fwd IAT Mean,same
+Fwd IAT Std,feature,float64,False,0.0,83228041.45824479,904575,Fwd IAT Std,same
+Fwd IAT Max,feature,int32,False,0.0,119999869.0,593657,Fwd IAT Max,same
+Fwd IAT Min,feature,int32,False,0.0,119999570.0,95372,Fwd IAT Min,same
+Bwd IAT Total,feature,int32,False,0.0,119999992.0,748668,Bwd IAT Total,same
+Bwd IAT Mean,feature,float64,False,0.0,119976977.0,825284,Bwd IAT Mean,same
+Bwd IAT Std,feature,float64,False,0.0,84620454.91855389,826383,Bwd IAT Std,same
+Bwd IAT Max,feature,int32,False,0.0,119991381.0,599830,Bwd IAT Max,same
+Bwd IAT Min,feature,int32,False,0.0,119976977.0,113690,Bwd IAT Min,same
+Fwd PSH Flags,feature,int16,False,0.0,5520.0,269,Fwd PSH Flags,same
+Bwd PSH Flags,feature,int16,False,0.0,9761.0,531,Bwd PSH Flags,same
+Fwd URG Flags,feature,int8,False,0.0,16.0,5,Fwd URG Flags,same
+Bwd URG Flags,feature,int8,False,0.0,2.0,2,Bwd URG Flags,same
+Fwd RST Flags,feature,int16,False,0.0,190.0,65,,new
+Bwd RST Flags,feature,int8,False,0.0,12.0,11,,new
+Fwd Header Length,feature,int16,False,-32708.0,32748.0,3678,Fwd Header Length,same
+Bwd Header Length,feature,int16,False,-32764.0,32680.0,3902,Bwd Header Length,same
+Fwd Packets/s,feature,float64,False,0.0,2000000.0,979328,Fwd Packets/s,same
+Bwd Packets/s,feature,float64,False,0.0,2000000.0,952962,Bwd Packets/s,same
+Packet Length Min,feature,int16,False,0.0,1408.0,171,Min Packet Length,renamed
+Packet Length Max,feature,int16,False,0.0,24820.0,5702,Max Packet Length,renamed
+Packet Length Mean,feature,float64,False,0.0,2125.666666666667,246404,Packet Length Mean,same
+Packet Length Std,feature,float64,False,0.0,4693.160684645995,376326,Packet Length Std,same
+Packet Length Variance,feature,float64,False,0.0,22025757.211906865,381790,Packet Length Variance,same
+FIN Flag Count,feature,int8,False,0.0,60.0,22,FIN Flag Count,same
+SYN Flag Count,feature,int8,False,0.0,52.0,19,SYN Flag Count,same
+RST Flag Count,feature,int16,False,0.0,190.0,66,RST Flag Count,same
+PSH Flag Count,feature,int16,False,0.0,9861.0,647,PSH Flag Count,same
+ACK Flag Count,feature,int32,False,0.0,511681.0,2318,ACK Flag Count,same
+URG Flag Count,feature,int8,False,0.0,16.0,5,URG Flag Count,same
+CWR Flag Count,feature,int8,False,0.0,23.0,9,CWE Flag Count,renamed
+ECE Flag Count,feature,int8,False,0.0,14.0,5,ECE Flag Count,same
+Down/Up Ratio,feature,float64,False,0.0,16.928571428571427,10444,Down/Up Ratio,same
+Average Packet Size,feature,float64,False,0.0,2125.6666666666665,193888,Average Packet Size,same
+Fwd Segment Size Avg,feature,float64,False,0.0,5775.5,84651,Avg Fwd Segment Size,renamed
+Bwd Segment Size Avg,feature,float64,False,0.0,4370.6865240023135,132824,Avg Bwd Segment Size,renamed
+Fwd Bytes/Bulk Avg,feature,int32,False,0.0,1827185.0,4569,Fwd Avg Bytes/Bulk,renamed
+Fwd Packet/Bulk Avg,feature,int16,False,0.0,3812.0,98,Fwd Avg Packets/Bulk,renamed
+Fwd Bulk Rate Avg,feature,int32,False,0.0,974000000.0,27741,Fwd Avg Bulk Rate,renamed
+Bwd Bytes/Bulk Avg,feature,int32,False,0.0,156761876.0,45451,Bwd Avg Bytes/Bulk,renamed
+Bwd Packet/Bulk Avg,feature,int32,False,0.0,58270.0,822,Bwd Avg Packets/Bulk,renamed
+Bwd Bulk Rate Avg,feature,int32,False,0.0,1369000000.0,150399,Bwd Avg Bulk Rate,renamed
+Subflow Fwd Packets,feature,int8,False,0.0,1.0,2,Subflow Fwd Packets,same
+Subflow Fwd Bytes,feature,int16,False,0.0,1777.0,983,Subflow Fwd Bytes,same
+Subflow Bwd Packets,feature,int8,False,0.0,1.0,2,Subflow Bwd Packets,same
+Subflow Bwd Bytes,feature,int16,False,0.0,2090.0,1600,Subflow Bwd Bytes,same
+FWD Init Win Bytes,feature,int32,False,0.0,65535.0,4095,Init_Win_bytes_forward,renamed
+Bwd Init Win Bytes,feature,int32,False,0.0,65535.0,10564,Init_Win_bytes_backward,renamed
+Fwd Act Data Pkts,feature,int16,False,0.0,9130.0,327,act_data_pkt_fwd,renamed
+Fwd Seg Size Min,feature,int8,False,0.0,44.0,9,min_seg_size_forward,renamed
+Active Mean,feature,float64,False,0.0,110097488.0,372746,Active Mean,same
+Active Std,feature,float64,False,0.0,74154397.74458432,210754,Active Std,same
+Active Max,feature,int32,False,0.0,110097488.0,340043,Active Max,same
+Active Min,feature,int32,False,0.0,110097488.0,210513,Active Min,same
+Idle Mean,feature,float64,False,0.0,119999735.0,443166,Idle Mean,same
+Idle Std,feature,float64,False,0.0,76914831.60257196,219246,Idle Std,same
+Idle Max,feature,int32,False,0.0,119999735.0,337366,Idle Max,same
+Idle Min,feature,int32,False,0.0,119999735.0,389181,Idle Min,same
+ICMP Code,feature,int8,True,-1.0,10.0,6,,new
+ICMP Type,feature,int8,True,-1.0,11.0,5,,new
+Total TCP Flow Time,feature,int64,False,0.0,30290439669.0,729017,,new
+pattern_id,flag,uint64,False,,,1715211,,
+label_conflict,flag,bool,False,,,2,,
+use_for_training,flag,bool,False,,,2,,
+Label,label,object,False,,,16,,
+attack_family,label,object,False,,,15,,
+is_malicious,label,int8,False,,,2,,
+label_original,label,object,False,,,27,,
+attempted_category,label,int8,False,,,8,,

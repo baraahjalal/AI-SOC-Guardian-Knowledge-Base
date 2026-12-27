@@ -1,0 +1,16 @@
+,original_raw,corrected_attack,corrected_attempted
+DoS Hulk,231073,158468,581
+Portscan,158930,159066,0
+DDoS,128027,95144,0
+DoS GoldenEye,10293,7567,80
+FTP-Patator,7938,3972,12
+SSH-Patator,5897,2961,27
+DoS Slowloris,5796,3859,1847
+DoS Slowhttptest,5499,1740,3368
+Botnet,1966,736,4067
+Web Attack - Brute Force,1507,73,1292
+Web Attack - XSS,652,18,655
+Infiltration,36,36,45
+Web Attack - SQL Injection,21,13,5
+Heartbleed,11,11,0
+Infiltration - Portscan,0,71767,0

@@ -21,13 +21,13 @@ updated: 2026-12-24
 |---|---|---|---|---|
 | 1 | Introduction | الخلفية، المشكلة، الأهداف، الأسئلة، النطاق، مخطط الرسالة | [[Chapter 1 - Introduction]] | النقاط جاهزة |
 | 2 | Literature Review | SOC وalert fatigue، كشف الهجمات بالـ ML، الشرح، ترتيب التنبيهات، الفجوة البحثية | [[Literature Matrix]] · [[References]] | بعد قراءة الأبحاث الستة الأولى |
-| 3 | Research Methodology | الداتا، التنظيف، الـ split، الموديلات، المقاييس، خطة التجارب | [[Dataset and Cleaning]] · [[Models and Evaluation]] | الداتا والتنظيف بس |
+| 3 | Research Methodology | الداتا وعلاش بدلناها، التنظيف، الـ split، الموديلات، المقاييس، خطة التجارب | [[Chapter 3 - Dataset Section]] · [[Dataset and Cleaning]] · [[Models and Evaluation]] | نص الداتا مسودة جاهزة |
 | 4 | System Design and Implementation | الأقسام 4.1 إلى 4.8 | [[Chapter 4 Requirements]] · [[System Architecture]] | 4.1 وجزء من 4.2 |
 | 5 | Experiments and Results | نتائج E1 إلى E5 | لا يوجد نتائج بعد | لا |
 | 6 | Discussion, Limitations and Ethics | تفسير النتائج والقيود والأخلاقيات | [[Dataset and Cleaning]] للقيود | القيود بس |
 | 7 | Conclusion and Future Work | جواب كل سؤال بحثي | لا يوجد نتائج بعد | لا |
 
-**Appendix:** قائمة الـ 76 feature، إعدادات الموديلات، روابط الكود، وطريقة التشغيل.
+**Appendix:** قائمة الـ 82 feature، إعدادات الموديلات، روابط الكود، وطريقة التشغيل.
 
 ## طريقة الشغل
 

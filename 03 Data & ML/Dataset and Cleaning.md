@@ -1,82 +1,83 @@
 ---
 tags: [data]
-source: "01-data-cleaning.ipynb, results/"
+source: "Kaggle: AI-SOC Guardian | 01 Data Cleaning (Corrected)"
+updated: 2026-12-27
 ---
 
 # Dataset and Cleaning
 
-**الداتا:** CIC-IDS2017، ثمانية ملفات CSV. التنظيف اشتغل على Kaggle يوم 20 ديسمبر 2026، وكل الفحوصات نجحت.
+**الداتا الحالية:** النسخة المصححة من CIC-IDS2017 (Liu2022)، خمسة ملفات CSV. علاش بدلنا: [[Corrected Dataset]]. النسخة القديمة: [[Original Dataset]].
+
+الـ notebook: [AI-SOC Guardian \| 01 Data Cleaning (Corrected)](https://www.kaggle.com/code/baraaharebi/ai-soc-guardian-01-data-cleaning-corrected)، خاصة. التفاصيل في [[Kaggle]].
 
 ## النتيجة
 
-| الخطوة | المحذوف | الباقي |
-|---|---:|---:|
-| الخام | 0 | 2,830,743 |
-| حذف NaN وinf | 2,867 | 2,827,876 |
-| حذف المكرر | 594,712 | 2,233,164 |
-| حذف الـ labels المتناقضة | 540 | **2,232,624** |
+| البند | العدد |
+|---|---:|
+| الصفوف الخام | 2,099,976 |
+| المحذوف (مدة صفر وقيم لا نهائية) | 5 |
+| **الصفوف النظيفة** | **2,099,971** |
+| Benign | 1,594,540 |
+| Malicious | 505,431 (24.1%) |
+| Attempted تحولت لـ Benign | 11,979 |
+| صفوف تكرر نمط سابق (موسومة، مش محذوفة) | 384,760 |
+| صفوف في أنماط متناقضة (موسومة) | 2,678 |
+| **`use_for_training`** | **1,715,197** |
+| Features | 82 |
 
-- **Benign:** 1,896,402
-- **Malicious:** 336,222 (15.1%)
-- **Features:** 76
-- كل صفوف NaN/inf سببها `Flow Duration = 0`.
+محتوى الملفات الخمسة مطابق للرسمي (CRC32)، والفحوصات النهائية كلها نجحت: 17 من 17.
 
-## الأعداد حسب الجلسة
+## الهجمات
 
-| Session | Benign | Malicious | الهجمات |
-|---|---:|---:|---|
-| MON | 458,826 | 0 | لا يوجد |
-| TUE | 380,113 | 9,150 | FTP-Patator, SSH-Patator |
-| WED | 379,456 | 193,620 | DoS Hulk, GoldenEye, slowloris, Slowhttptest, Heartbleed |
-| THU_AM | 140,876 | 2,143 | Web Attacks |
-| THU_PM | 190,770 | 36 | Infiltration |
-| FRI_AM | 157,385 | 1,412 | Bot |
-| FRI_PS | 103,854 | 1,850 | PortScan |
-| FRI_DD | 85,122 | 128,011 | DDoS |
+| الهجوم | اليوم | الوقت (UTC) | عدد الـ flows |
+|---|---|---|---:|
+| FTP-Patator | TUE | 12:19 إلى 13:20 | 3,972 |
+| SSH-Patator | TUE | 17:09 إلى 19:04 | 2,961 |
+| DoS Slowloris | WED | 12:48 إلى 13:11 | 3,859 |
+| DoS Slowhttptest | WED | 13:15 إلى 13:36 | 1,740 |
+| DoS Hulk | WED | 13:43 إلى 14:01 | 158,468 |
+| DoS GoldenEye | WED | 14:10 إلى 14:20 | 7,567 |
+| Heartbleed | WED | 18:12 إلى 18:32 | 11 |
+| Web Attack - Brute Force | THU | 12:19 إلى 13:00 | 73 |
+| Web Attack - XSS | THU | 13:16 إلى 13:35 | 18 |
+| Web Attack - SQL Injection | THU | 13:35 إلى 13:42 | 13 |
+| Infiltration - Portscan | THU | 17:00 إلى 18:46 | 71,767 |
+| Infiltration | THU | 17:19 إلى 18:46 | 36 |
+| Botnet | FRI | 13:04 إلى 14:02 | 736 |
+| Portscan | FRI | 16:55 إلى 18:24 | 159,066 |
+| DDoS | FRI | 18:56 إلى 19:16 | 95,144 |
+
+Monday كله benign.
+
+![[corrected_fig02_attack_windows.png|650]]
 
 > [!warning] مهم للـ split
-> كل نوع هجوم موجود في جلسة واحدة بس. لو حجزنا جلسة كاملة للاختبار، الموديل هيتختبر على هجوم ما شافاش. التفاصيل في [[Open Questions]].
+> كل هجوم في يوم واحد، إلا فحص المنافذ (الخميس والجمعة). ولأن عندنا وقت، نقدروا نقسموا كل هجوم زمنيًا: أوله للتدريب وآخره للاختبار. القرار مازال مفتوح (Q1 في [[Open Questions]]).
 
-## الأعداد حسب الفئة
+## كيف نستعملوا الملف
 
-| Class | قبل | بعد |
-|---|---:|---:|
-| Benign | 2,273,097 | 1,896,402 |
-| DoS Hulk | 231,073 | 172,712 |
-| PortScan | 158,930 | 1,850 |
-| DDoS | 128,027 | 128,011 |
-| DoS GoldenEye | 10,293 | 10,286 |
-| FTP-Patator | 7,938 | 5,931 |
-| SSH-Patator | 5,897 | 3,219 |
-| DoS slowloris | 5,796 | 5,383 |
-| DoS Slowhttptest | 5,499 | 5,228 |
-| Bot | 1,966 | 1,412 |
-| Web Attack - Brute Force | 1,507 | 1,470 |
-| Web Attack - XSS | 652 | 652 |
-| Infiltration | 36 | 36 |
-| Web Attack - Sql Injection | 21 | 21 |
-| Heartbleed | 11 | 11 |
-
-PortScan قل هلبا لأن 98.8% من صفوفه مكررة بعد فصل `Destination Port`.
+- **التدريب:** صفوف `use_for_training = True`، والأعمدة الموجودة في `feature_columns.json` بس.
+- **الـ split:** نفس `pattern_id` ما يظهرش في التدريب والاختبار. فيه 48,158 نمط متكرر في أكثر من يوم.
+- **الـ replay:** كل الصفوف بترتيبها. الترتيب حسب `flow_end`، لأن السجل ما يكملش قبل ما ينتهي الـ flow.
+- **نتيجة كل هجوم:** `attack_family`، لأن فحص المنافذ عنده اسمين.
+- **الـ criticality والتجميع:** عناوين الأجهزة في ملف الـ metadata، وما فيهش أي label.
 
 ## القيود اللي لازم تنذكر في الرسالة
 
-1. التنظيف ما يصلحش أخطاء الـ labels وبناء الـ flows المعروفة في الداتا نفسها (Engelen2021, Liu2022 في [[References]]، وQ10 في [[Open Questions]]).
-2. ما فيش timestamp، فالترتيب داخل الجلسة غير معروف.
-3. ما فيش IP addresses.
-4. Heartbleed وInfiltration وSQL Injection نادرة جداً.
-5. فيه قيم سالبة انخلت زي ما هي، أكثرها `Init_Win_bytes_backward` (50.2% من الصفوف).
+1. ترافيك مختبر من 2017، ونسبة الهجمات فيه ناتجة عن تصميم التجربة، وما تمثلش شبكة حقيقية.
+2. Heartbleed وSQL Injection وXSS أقل من 20 flow لكل واحد.
+3. DoS Hulk منفذ بطريقة غير صحيحة حسب المؤلفين، وأربع قيم من عمود واحد تكشف 99.93% منه (R4 في [[Project Review]]).
+4. `Fwd Header Length` فيه على الأقل 461 صف قيمتها مستحيلة، و`Bwd Header Length` فيه 657. شكلها رقم 16-bit تجاوز سعته، والسبب مش مؤكد.
+5. فيه 4,128 flow مرتبطة بعنوان المهاجم ومصنفة سليمة من المؤلفين. ما بدلناهاش.
+6. ثلاثة أزواج أعمدة تحمل نفس المعلومة: `Fwd Packet Length Mean` مع `Fwd Segment Size Avg`، و`Bwd Packet Length Mean` مع `Bwd Segment Size Avg`، و`Packet Length Mean` مع `Average Packet Size`. نقرروا في التدريب.
 
-![[fig05_negative_values.png|500]]
+أسباب كل قرار: [[Decision Log]].
 
-## ملفات موجودة على Kaggle بس
+## الملفات
 
-- `cicids2017_clean.parquet`، حوالي 296.5 MB
-- `cicids2017_metadata.parquet`
+على Kaggle في output الـ notebook: `cicids2017_corrected_clean.parquet` (331.5 MB) و`cicids2017_corrected_metadata.parquet` (74.7 MB).
 
-قائمة الـ 76 feature بالترتيب: [[feature_columns.json]] · كل الـ notebooks: [[Kaggle]]
+هنا في مجلد `results-corrected`: [[corrected_cleaning_report.json]] · [[corrected_feature_columns.json]] · [[corrected_data_dictionary.csv]] · [[corrected_attack_windows.csv]] · [[corrected_original_vs_corrected.csv]] والرسومات الستة ونسخة من الـ notebook.
 
-SHA-256 متاع الملف النظيف:
-`587a1ce03976a1bf3b0607f2d7bcfa51a7728287af6b82f1fb1bc906df714fed`
-
-الكود كامل: [[Cleaning Notebook (readable)]] · أسباب القرارات: [[Decision Log]]
+SHA-256 متاع الملف النظيف، نفسه في تشغيلين يوم 2026-12-27:
+`dac74bd6c152b619e871b70a598a3a0fbcd506ecc0158500d4ac0ce6f08fafc7`

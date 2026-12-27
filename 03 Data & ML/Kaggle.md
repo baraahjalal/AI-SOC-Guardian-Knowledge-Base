@@ -1,22 +1,25 @@
 ---
 tags: [data, kaggle]
 source: "kaggle.com/baraaharebi"
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # Kaggle
 
 الحساب مربوط عن طريق أداة Kaggle الرسمية. ما فيش token محفوظ في القاعدة.
 
-**الداتا المستخدمة:** https://www.kaggle.com/datasets/chethuhn/network-intrusion-dataset
+**الداتا المستخدمة توّا:** [ernie55ernie/improved-cicids2017-and-csecicids2018](https://www.kaggle.com/datasets/ernie55ernie/improved-cicids2017-and-csecicids2018)، مجلد `CICIDS2017_improved` بس.
+
+**الداتا السابقة:** https://www.kaggle.com/datasets/chethuhn/network-intrusion-dataset
 
 ## الـ Notebooks
 
 | المرحلة | Notebook | الحالة |
 |---|---|---|
-| 01 | [AI-SOC Guardian \| 01 Data Cleaning](https://www.kaggle.com/code/baraaharebi/ai-soc-guardian-01-data-cleaning) | مكتمل |
+| 01 | [AI-SOC Guardian \| 01 Data Cleaning (Corrected)](https://www.kaggle.com/code/baraaharebi/ai-soc-guardian-01-data-cleaning-corrected) | **المعتمد**، على الداتا المصححة، خاص |
+| 01 (سابق) | [AI-SOC Guardian \| 01 Data Cleaning](https://www.kaggle.com/code/baraaharebi/ai-soc-guardian-01-data-cleaning) | للمقارنة، على الداتا الأصلية |
 
-ما فيش notebook للـ split ولا للتدريب لحد 2026-12-24.
+ما فيش notebook للـ split ولا للتدريب لحد 2026-12-27.
 
 > [!info] تنظيف الحساب
 > يوم 2026-12-24 انحذفت 8 notebooks قديمة أو فاضية بعد التأكيد. نسخة من أول فحص للداتا محفوظة: [[OLD - cleaning-data (first exploration).ipynb]]
@@ -31,16 +34,15 @@ updated: 2026-12-24
 
 ## التحقق
 
-- كود الـ notebook المعتمد على Kaggle مطابق لـ [[01-data-cleaning.ipynb]].
-- ثلاثة تشغيلات عطوا نفس الـ SHA-256 للملف النظيف، آخرها يوم 2026-12-24 بعد تعديل التنسيق. يعني التنظيف قابل للتكرار.
+- **الـ notebook المعتمد (Corrected):** تشغيلين يوم 2026-12-27 عطوا نفس SHA-256 للملف النظيف وللـ metadata. الكود المنشور مطابق لـ [[01-data-cleaning-corrected.ipynb]]. التشغيل ياخذ حوالي 3 دقائق.
+- **السابق:** الكود مطابق لـ [[01-data-cleaning.ipynb]]، وثلاث تشغيلات عطوا نفس SHA-256.
 
-## ملفات الـ Output على Kaggle
+## ملفات الـ Output
 
-- الداتا: `cicids2017_clean.parquet`, `cicids2017_metadata.parquet`
-- الجداول: `removed_rows_by_session_and_class.csv`, `cleaned_preview_sample.csv` والملفات الموجودة في `07 Sources/results`
-- الرسومات: `fig01` إلى `fig09`. الموجودة هنا هي `fig05` بس.
+- المعتمد: مشروحة في [[Dataset and Cleaning]].
+- السابق: `cicids2017_clean.parquet` و`cicids2017_metadata.parquet`، والباقي في `07 Sources/results`.
 
-لاستخدام الداتا النظيفة في notebook جديد على Kaggle: **Add Input**، وبعدها اختيار output متاع `AI-SOC Guardian | 01 Data Cleaning`.
+لاستخدام الداتا النظيفة في notebook جديد: **Add Input**، وبعدها اختيار output متاع `AI-SOC Guardian | 01 Data Cleaning (Corrected)`.
 
 ## نظام التسمية
 

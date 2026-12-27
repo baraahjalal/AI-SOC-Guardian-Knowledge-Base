@@ -19,10 +19,10 @@ tags: [index]
 |---|---|
 | المشروع | [[Project Overview]] · [[Supervisor Notes]] · [[Message to Supervisor]] · [[Chapter 4 Requirements]] |
 | التصميم | [[System Architecture]] |
-| الداتا والموديلات | [[Dataset and Cleaning]] · [[Corrected Dataset]] · [[Models and Evaluation]] · [[Kaggle]] |
+| الداتا والموديلات | [[Dataset and Cleaning]] · [[Corrected Dataset]] · [[Original Dataset]] · [[Models and Evaluation]] · [[Kaggle]] |
 | القرارات | [[Decision Log]] · [[Open Questions]] · [[Project Review]] · [[Known Source Errors]] |
 | التقدم | [[Pending]] · [[Current Status]] · [[Timeline]] · [[Tools and Skills]] |
-| التوثيق | [[Thesis Plan]] · [[Chapter 1 - Introduction]] · [[Thesis Examples]] |
+| التوثيق | [[Thesis Plan]] · [[Chapter 1 - Introduction]] · [[Chapter 3 - Dataset Section]] · [[Thesis Examples]] |
 | المراجع | [[References]] · [[Literature Matrix]] |
 | الملفات الأصلية | [[Sources Index]] |
 | الأرشيف | [[Archive Notice]] |
